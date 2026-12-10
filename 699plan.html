@@ -347,6 +347,95 @@
     border-top: 1px solid var(--border);
   }
   footer a { color: var(--gold); text-decoration: underline; }
+
+  /* FAQ Accordion Section */
+  .faq-wrap {
+    margin-top: 28px;
+    scroll-margin-top: 68px;
+  }
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  details.faq-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  details.faq-item[open] {
+    border-color: rgba(251, 191, 36, 0.45);
+    background: var(--surface-2);
+  }
+  details.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 15px 18px;
+    font-size: 14.5px;
+    font-weight: 800;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    user-select: none;
+  }
+  details.faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chev {
+    width: 26px;
+    height: 26px;
+    min-width: 26px;
+    border-radius: 999px;
+    background: rgba(251, 191, 36, 0.14);
+    color: var(--gold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 900;
+    transition: transform 0.22s ease;
+  }
+  details.faq-item[open] .faq-chev {
+    transform: rotate(45deg);
+    background: var(--gold);
+    color: #0b0f19;
+  }
+  .faq-ans {
+    padding: 0 18px 16px;
+    font-size: 13.5px;
+    color: #cbd5e1;
+    line-height: 1.65;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 12px;
+  }
+  .faq-ans strong { color: var(--gold); }
+  .faq-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  @media (max-width: 640px) { .faq-compare { grid-template-columns: 1fr; } }
+  .cmp-box {
+    padding: 11px 13px;
+    border-radius: 12px;
+    font-size: 12.5px;
+    line-height: 1.55;
+  }
+  .cmp-without {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.28);
+    color: #fecaca;
+  }
+  .cmp-with {
+    background: rgba(16, 185, 129, 0.09);
+    border: 1px solid rgba(16, 185, 129, 0.32);
+    color: #d1fae5;
+  }
+
 </style>
 </head>
 <body>
@@ -361,6 +450,7 @@
     <nav class="nav-tabs" aria-label="Quotation Sections">
       <a class="nav-tab" href="#tools">5 கருவிகள்</a>
       <a class="nav-tab" href="#benefits">நன்மைகள்</a>
+      <a class="nav-tab" href="#faq">கேள்விகள் (FAQ)</a>
       <a class="nav-tab" href="#verify">சரிபார்ப்பு</a>
       <a class="nav-tab cta-mini" href="#pay">Pay ₹699</a>
     </nav>
@@ -589,6 +679,129 @@
       <span class="pay-badge trust">
         🔐 256-Bit SSL Encrypted
       </span>
+    </div>
+  </section>
+
+  
+  <!-- FAQ Accordion Section -->
+  <section class="faq-wrap" id="faq" aria-label="Frequently Asked Questions">
+    <div class="sec-head" style="margin-top: 26px;">
+      <h2>❓ அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQ — சந்தேகங்களும் விளக்கங்களும்)</h2>
+    </div>
+
+    <div class="faq-list">
+      <!-- Q1: Will it increase my sales? (Honest explanation, no fake guarantee) -->
+      <details class="faq-item" open>
+        <summary>
+          <span>1. இதை வாங்கினால் என் கடையின் விற்பனை (Sales) உடனே அதிகரிக்குமா?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          விற்பனை என்பது உங்கள் பொருளின் தரம், விலை மற்றும் வாடிக்கையாளர் சேவையைப் பொறுத்தது — எனவே நாங்கள் போலியான "100% கேரண்டி" வாக்குறுதி அளிக்க மாட்டோம். ஆனால் <strong>இந்த காம்போ விற்பனை வளரத் தேவையான டிஜிட்டல் அடித்தளத்தை (Digital Visibility &amp; Trust) உருவாக்கித் தருகிறது:</strong><br>
+          • அருகிலுள்ளவர்கள் Google-இல் தேடும்போது உங்கள் கடை <strong>Google Maps-இல் முதலில் தெரியும்</strong>.<br>
+          • <strong>5-ஸ்டார் Google Review QR</strong> மூலம் உங்கள் கடையின் மதிப்புரைகள் (Ratings) அதிகரிக்கும்போது, புதிய வாடிக்கையாளர்கள் தயக்கமின்றி உங்கள் கடைக்கு வருவார்கள்.<br>
+          • <strong>Shop Bio Site</strong> மூலம் உங்கள் கடை எண், WhatsApp மற்றும் லொகேஷனை வாடிக்கையாளர்கள் நண்பர்களுக்கு எளிதில் பகிர முடியும்.
+        </div>
+      </details>
+
+      <!-- Q2: What do I get in this ₹699 combo? -->
+      <details class="faq-item">
+        <summary>
+          <span>2. இந்த ₹699 காம்போவில் எனக்கு என்னென்ன முழுமையாகக் கிடைக்கும்?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          ஒரே தொகுப்பில் <strong>5 முழுமையான டிஜிட்டல் தீர்வுகள்</strong> உங்கள் கடை பெயரில் அமைத்துத் தரப்படும்:<br>
+          1. <strong>Google Review QR வடிவமைப்பு &amp; Print-Ready PDF / Images:</strong> கவுண்டர் அல்லது சுவரில் ஒட்டி அச்சிடத் தயாரான High-Resolution QR கோப்புகள் (டிஜிட்டல் கோப்புகள் மட்டும்; பிளாஸ்டிக் ஸ்டாண்டி இல்லை).<br>
+          2. <strong>Shop Bio Site (மினி இணையதளம்):</strong> Call, WhatsApp, Google Maps Location, கடை நேரம் மற்றும் சலுகைகள் கொண்ட வேகமான மொபைல் பக்கம்.<br>
+          3. <strong>Shop Manager App:</strong> தினசரி Cash &amp; UPI விற்பனை, ஸ்டாக் (Stock), உதார் / கடன் கணக்கு (Udhaar) மற்றும் கால்குலேட்டர் வசதி.<br>
+          4. <strong>Tamil Voice Note Reminder:</strong> டைப் செய்யாமல் தமிழிலேயே பேசி பில், சரக்கு ஆர்டர் மற்றும் வசூல் நினைவூட்டல்களை வைக்கும் வசதி.<br>
+          5. <strong>Google Maps SEO &amp; Profile Update:</strong> உங்கள் Google Business Profile-ஐ முழுமையாகச் சரிசெய்து Local SEO அமைத்தல்.
+        </div>
+      </details>
+
+      <!-- Q3: Why do I need this for my shop? -->
+      <details class="faq-item">
+        <summary>
+          <span>3. என் கடைக்கு இந்த டிஜிட்டல் அமைப்பு ஏன் அவசியம் தேவை?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          இன்று 10-இல் 8 வாடிக்கையாளர்கள் ஒரு கடைக்கு வருவதற்கு முன் <strong>Google Maps மற்றும் Reviews</strong>-ஐப் பார்க்கிறார்கள். உங்கள் கடைக்கு Google-இல் சரியான விவரங்களோ நல்ல மதிப்புரைகளோ இல்லையென்றால், அந்த வாடிக்கையாளர்கள் அருகிலுள்ள வேறு கடைக்குச் சென்றுவிடுவார்கள். மேலும் தினசரி Cash, UPI, கடன் (Udhaar) கணக்குகளை நோட்டில் எழுதித் தொலைப்பதை விட மொபைலிலேயே பாதுகாப்பாக வைத்துக்கொள்ள இது பெரிதும் உதவும்.
+        </div>
+      </details>
+
+      <!-- Q4: Shops WITH this vs WITHOUT this -->
+      <details class="faq-item">
+        <summary>
+          <span>4. இந்த வசதி உள்ள கடைகளுக்கும், இல்லாத கடைகளுக்கும் என்ன வித்தியாசம்?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          <div class="faq-compare">
+            <div class="cmp-box cmp-without">
+              <strong>❌ இந்த வசதி இல்லாத கடைகள்:</strong><br>
+              • புதியவர்கள் Google-இல் தேடினால் கடை பெயர் அல்லது சரியான நேரம்/எண் தெரியாது.<br>
+              • நல்ல சேவை வழங்கினாலும் வாடிக்கையாளர்கள் Google Review போட மாட்டார்கள்.<br>
+              • கடை விவரங்களை WhatsApp-இல் தனித்தனியாக டைப் செய்து அனுப்ப வேண்டும்.<br>
+              • Cash, UPI &amp; கடன் கணக்குகள் நோட்டில் குழப்பமாக இருக்கும்.
+            </div>
+            <div class="cmp-box cmp-with">
+              <strong>✅ Sindora Combo உள்ள கடைகள்:</strong><br>
+              • Google Maps-இல் முழு விவரங்களுடன் கடை தெளிவாகத் தெரியும்.<br>
+              • QR ஸ்கேன் மூலம் வாடிக்கையாளர்கள் எளிதாக 5-ஸ்டார் Review கொடுப்பார்கள்.<br>
+              • ஒரே Bio Site லிங்கில் Call, WhatsApp &amp; Location பகிரலாம்.<br>
+              • மொபைலிலேயே தினசரி விற்பனை, கடன் &amp; குரல் நினைவூட்டல்களை எளிதாக நிர்வகிக்கலாம்.
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Q5: One-time payment vs monthly + Free Hosting -->
+      <details class="faq-item">
+        <summary>
+          <span>5. இது மாதாந்திர கட்டணமா? இணையதளத்திற்கு (Bio Site) Hosting கட்டணம் உண்டா?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          <strong>இல்லை — இது முழுக்க முழுக்க ஒரே ஒரு முறை செலுத்தும் கட்டணம் (One-Time Payment ₹699) மட்டுமே!</strong><br>
+          • எந்த மாதாந்திர கட்டணமோ (Monthly Fees) அல்லது மறைமுகக் கட்டணமோ கிடையாது.<br>
+          • உங்கள் <strong>Shop Bio Site-க்கு வாழ்நாள் இலவச ஹோஸ்டிங் (Free Hosting)</strong> வழங்கப்படுகிறது — அதற்காக நீங்கள் தனியாக சர்வர் கட்டணம் கட்டத் தேவையில்லை.
+        </div>
+      </details>
+
+      <!-- Q6: Delivery Time & How Setup Works -->
+      <details class="faq-item">
+        <summary>
+          <span>6. கட்டணம் செலுத்திய பிறகு எவ்வளவு நேரத்தில் என் கடைக்கு அமைத்துத் தருவீர்கள்?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          நீங்கள் Razorpay மூலம் <strong>₹699</strong> செலுத்தியவுடன், உங்கள் கடை பெயர், முகவரி, தொடர்பு எண் மற்றும் Google Maps விவரங்களை WhatsApp-இல் பெறுவோம். <strong>24 மணி நேரத்திற்குள்</strong> உங்கள் Shop Bio Site, Print-Ready Google Review QR PDF &amp; Image கோப்புகள், Shop Manager App மற்றும் Google Maps SEO அனைத்தும் முழுமையாகத் தயார் செய்து உங்கள் WhatsApp-க்கே அனுப்பி வைக்கப்படும்.
+        </div>
+      </details>
+
+      <!-- Q7: Technical Knowledge & Mobile Support -->
+      <details class="faq-item">
+        <summary>
+          <span>7. எனக்கு கம்ப்யூட்டர் அல்லது தொழில்நுட்ப அறிவு இல்லை — என்னால் பயன்படுத்த முடியுமா?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          <strong>நிச்சயமாக முடியும்!</strong> இதற்கு எந்த தொழில்நுட்ப அறிவும் தேவையில்லை. நீங்கள் சாதாரணமாக WhatsApp பயன்படுத்துவது போலவே உங்கள் Android / iPhone மொபைலில் எல்லாவற்றையும் மிக எளிதாகப் பயன்படுத்தலாம். மேலும் அனைத்து செட்டப்பையும் <strong>Sindora குழுவே</strong> உங்களுக்காக முழுமையாகச் செய்து கொடுத்து, பயன்படுத்தும் முறையையும் எளிமையாக விளக்கித் தரும்.
+        </div>
+      </details>
+
+      <!-- Q8: Printed QR vs Digital File -->
+      <details class="faq-item">
+        <summary>
+          <span>8. QR ஸ்டிக்கரை நீங்களே அச்சிட்டு கொரியரில் அனுப்புவீர்களா?</span>
+          <span class="faq-chev">+</span>
+        </summary>
+        <div class="faq-ans">
+          இந்த ₹699 காம்போவில் <strong>அச்சிடத் தயாரான High-Resolution Print PDF மற்றும் Image கோப்புகள் (Digital Files)</strong> வழங்கப்படும். பிளாஸ்டிக் ஸ்டாண்டி அல்லது கொரியர் டெலிவரி இதில் இல்லை. நீங்கள் எங்கள் PDF கோப்பை அருகிலுள்ள எந்த பிரிண்டிங் / DTP கடையிலும் கொடுத்து ₹20–₹50 செலவில் ஸ்டிக்கர் அல்லது போஸ்டராக உடனே பிரிண்ட் எடுத்து உங்கள் கவுண்டரில் ஒட்டிக்கொள்ளலாம்.
+        </div>
+      </details>
     </div>
   </section>
 
